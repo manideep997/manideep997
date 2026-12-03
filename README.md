@@ -14,7 +14,7 @@
 
 **AI / ML · Generative AI · LLM Applications · Intelligent Software**
 
-*Curious by nature. Builder by practice. Engineer in progress.*
+*Curious by nature.*
 
 </div>
 
