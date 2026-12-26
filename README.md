@@ -193,13 +193,14 @@ A hackathon project exploring stadium telemetry, crowd-flow awareness, interacti
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=manideep997&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0F766E&text_color=334155&icon_color=0D9488&include_all_commits=true" alt="GitHub statistics"/>
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=manideep997&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manideep997&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=0F766E&text_color=334155&langs_count=6" alt="Most used languages"/>
+<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=manideep997&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=manideep997&bg_color=F8FAFC&color=334155&line=0D9488&point=0F766E&area=true&hide_border=true" alt="GitHub activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=manideep997&theme=github-dark&hide_border=true&area=true" alt="GitHub activity graph"/>
 
 </div>
+
 
 ---
 
