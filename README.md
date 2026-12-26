@@ -74,7 +74,7 @@ An ongoing research-oriented project exploring how neural representations of sou
 
 **AI-powered security research agent**
 
-<img src="./assets/sable.png" width="100%" alt="Sable security research agent"/>
+
 
 An AI agent designed to discover and evaluate security research, helping users identify relevant research and assess its practical significance.
 
@@ -89,7 +89,7 @@ An AI agent designed to discover and evaluate security research, helping users i
 
 **Machine learning for chemical reaction prediction**
 
-<img src="./assets/synthiq.png" width="100%" alt="SynthIQ application"/>
+
 
 A machine learning application exploring chemical reaction prediction using Random Forest models and feature-engineered inputs, with an interactive interface for examining predictions.
 
@@ -106,7 +106,7 @@ A machine learning application exploring chemical reaction prediction using Rand
 
 **Environmental impact analysis platform**
 
-<img src="./assets/ecotrack.png" width="100%" alt="EcoTrack dashboard"/>
+
 
 An environmental analytics application featuring carbon-footprint tracking, historical trends, activity categorization, and environmental insights.
 
@@ -123,7 +123,6 @@ An environmental analytics application featuring carbon-footprint tracking, hist
 
 **Intelligent venue experience prototype**
 
-<img src="./assets/sentient-stadium.png" width="100%" alt="Sentient Stadium interface"/>
 
 A hackathon project exploring stadium telemetry, crowd-flow awareness, interactive assistance, and AI-supported venue operations.
 
